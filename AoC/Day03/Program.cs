@@ -1,2 +1,2 @@
-﻿string[] input = File.ReadAllLines("input.txt");
-Console.WriteLine(input[0]);
+﻿string input = File.ReadAllText("input.txt");
+Console.WriteLine(input);
